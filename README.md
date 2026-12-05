@@ -1477,6 +1477,7 @@ Contains topicwise list of solved problems.
 
 
 
+
 <!---GeeksForGeeks Tags Start-->
 # GeeksForGeeks Tags
 
@@ -1610,6 +1611,7 @@ Contains topicwise list of solved problems.
 | [count-edges-in-graph](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Easy/count-edges-in-graph/) | Easy |
 | [count-groups-of-1s-surrounded-by-0s](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Hard/count-groups-of-1s-surrounded-by-0s/) | Hard |
 | [count-indices-that-escape-array](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/count-indices-that-escape-array/) | Medium |
+| [count-strongly-connected-components](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/count-strongly-connected-components/) | Medium |
 | [critical-connections-in-graph](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Hard/critical-connections-in-graph/) | Hard |
 | [flood-fill-algorithm](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/flood-fill-algorithm/) | Medium |
 | [hamiltonian-path](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/hamiltonian-path/) | Medium |
@@ -2672,7 +2674,13 @@ Contains topicwise list of solved problems.
 | ------- | ------- |
 | [count-edges-in-graph](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Easy/count-edges-in-graph/) | Easy |
 
+## Strongly Connected Components
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [count-strongly-connected-components](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/count-strongly-connected-components/) | Medium |
+
 <!---GeeksForGeeks Tags End-->
+
 
 
 
