@@ -1478,6 +1478,7 @@ Contains topicwise list of solved problems.
 
 
 
+
 <!---GeeksForGeeks Tags Start-->
 # GeeksForGeeks Tags
 
@@ -1619,6 +1620,7 @@ Contains topicwise list of solved problems.
 | [minimum-cost-to-visit-favorite-colonies](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Hard/minimum-cost-to-visit-favorite-colonies/) | Hard |
 | [minimum-edges-between-two-vertices](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Easy/minimum-edges-between-two-vertices/) | Easy |
 | [minimum-multiplications-to-reach-end](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/minimum-multiplications-to-reach-end/) | Medium |
+| [minimum-weight-cycle](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Hard/minimum-weight-cycle/) | Hard |
 | [rotten-oranges](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/rotten-oranges/) | Medium |
 | [shortest-path-in-directed-acyclic-graph](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/shortest-path-in-directed-acyclic-graph/) | Medium |
 | [shortest-path-in-unweighted-graph](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/shortest-path-in-unweighted-graph/) | Medium |
@@ -2680,6 +2682,7 @@ Contains topicwise list of solved problems.
 | [count-strongly-connected-components](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/count-strongly-connected-components/) | Medium |
 
 <!---GeeksForGeeks Tags End-->
+
 
 
 
