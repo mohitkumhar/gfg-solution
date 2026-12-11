@@ -171,6 +171,7 @@ Contains topicwise list of solved problems.
 
 
 
+
 <!---GeeksForGeeks Companies Start-->
 # GeeksForGeeks Companies
 
@@ -382,6 +383,7 @@ Contains topicwise list of solved problems.
 | [diameter-of-a-binary-tree](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/diameter-of-a-binary-tree/) | Medium |
 | [flood-fill-algorithm](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/flood-fill-algorithm/) | Medium |
 | [generate-permutations-of-an-array](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/generate-permutations-of-an-array/) | Medium |
+| [graph-diameter](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/graph-diameter/) | Medium |
 | [koko-eating-bananas](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/koko-eating-bananas/) | Medium |
 | [largest-subarray-with-0-sum](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/largest-subarray-with-0-sum/) | Medium |
 | [longest-prefix-suffix](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Hard/longest-prefix-suffix/) | Hard |
@@ -1233,7 +1235,9 @@ Contains topicwise list of solved problems.
 
 
 
+
 <hr>
+
 
 
 
@@ -1594,6 +1598,7 @@ Contains topicwise list of solved problems.
 | [count-groups-of-1s-surrounded-by-0s](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Hard/count-groups-of-1s-surrounded-by-0s/) | Hard |
 | [count-indices-that-escape-array](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/count-indices-that-escape-array/) | Medium |
 | [flood-fill-algorithm](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/flood-fill-algorithm/) | Medium |
+| [graph-diameter](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/graph-diameter/) | Medium |
 | [hamiltonian-path](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/hamiltonian-path/) | Medium |
 | [minimum-cost-to-visit-favorite-colonies](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Hard/minimum-cost-to-visit-favorite-colonies/) | Hard |
 | [minimum-edges-between-two-vertices](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Easy/minimum-edges-between-two-vertices/) | Easy |
@@ -1615,6 +1620,7 @@ Contains topicwise list of solved problems.
 | [count-strongly-connected-components](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/count-strongly-connected-components/) | Medium |
 | [critical-connections-in-graph](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Hard/critical-connections-in-graph/) | Hard |
 | [flood-fill-algorithm](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/flood-fill-algorithm/) | Medium |
+| [graph-diameter](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/graph-diameter/) | Medium |
 | [hamiltonian-path](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/hamiltonian-path/) | Medium |
 | [largest-sum-cycle](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Hard/largest-sum-cycle/) | Hard |
 | [minimum-cost-to-visit-favorite-colonies](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Hard/minimum-cost-to-visit-favorite-colonies/) | Hard |
@@ -2681,7 +2687,13 @@ Contains topicwise list of solved problems.
 | ------- | ------- |
 | [count-strongly-connected-components](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/count-strongly-connected-components/) | Medium |
 
+## Diameter Tree Using Dfs
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [graph-diameter](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/graph-diameter/) | Medium |
+
 <!---GeeksForGeeks Tags End-->
+
 
 
 
