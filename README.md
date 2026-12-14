@@ -1483,6 +1483,7 @@ Contains topicwise list of solved problems.
 
 
 
+
 <!---GeeksForGeeks Tags Start-->
 # GeeksForGeeks Tags
 
@@ -1603,6 +1604,7 @@ Contains topicwise list of solved problems.
 | [minimum-cost-to-visit-favorite-colonies](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Hard/minimum-cost-to-visit-favorite-colonies/) | Hard |
 | [minimum-edges-between-two-vertices](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Easy/minimum-edges-between-two-vertices/) | Easy |
 | [party-in-town](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/party-in-town/) | Medium |
+| [reachable-rooms](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Hard/reachable-rooms/) | Hard |
 | [shortest-safe-route-in-grid](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/shortest-safe-route-in-grid/) | Medium |
 | [water-connection-problem](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Hard/water-connection-problem/) | Hard |
 | [word-search](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/word-search/) | Medium |
@@ -1627,6 +1629,7 @@ Contains topicwise list of solved problems.
 | [minimum-edges-between-two-vertices](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Easy/minimum-edges-between-two-vertices/) | Easy |
 | [minimum-multiplications-to-reach-end](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/minimum-multiplications-to-reach-end/) | Medium |
 | [minimum-weight-cycle](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Hard/minimum-weight-cycle/) | Hard |
+| [reachable-rooms](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Hard/reachable-rooms/) | Hard |
 | [rotten-oranges](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/rotten-oranges/) | Medium |
 | [shortest-path-in-directed-acyclic-graph](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/shortest-path-in-directed-acyclic-graph/) | Medium |
 | [shortest-path-in-unweighted-graph](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/shortest-path-in-unweighted-graph/) | Medium |
@@ -2383,6 +2386,7 @@ Contains topicwise list of solved problems.
 | [minimum-cost-to-visit-favorite-colonies](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Hard/minimum-cost-to-visit-favorite-colonies/) | Hard |
 | [minimum-edges-between-two-vertices](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Easy/minimum-edges-between-two-vertices/) | Easy |
 | [minimum-multiplications-to-reach-end](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/minimum-multiplications-to-reach-end/) | Medium |
+| [reachable-rooms](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Hard/reachable-rooms/) | Hard |
 | [shortest-path-in-unweighted-graph](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/shortest-path-in-unweighted-graph/) | Medium |
 | [shortest-transformation-length-in-a-word-list](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Hard/shortest-transformation-length-in-a-word-list/) | Hard |
 | [shortest-transformation-sequences-in-a-word-list](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Hard/shortest-transformation-sequences-in-a-word-list/) | Hard |
@@ -2692,7 +2696,13 @@ Contains topicwise list of solved problems.
 | ------- | ------- |
 | [graph-diameter](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/graph-diameter/) | Medium |
 
+## Reachable Rooms
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [reachable-rooms](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Hard/reachable-rooms/) | Hard |
+
 <!---GeeksForGeeks Tags End-->
+
 
 
 
