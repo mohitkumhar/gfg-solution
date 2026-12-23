@@ -1484,6 +1484,7 @@ Contains topicwise list of solved problems.
 
 
 
+
 <!---GeeksForGeeks Tags Start-->
 # GeeksForGeeks Tags
 
@@ -1509,6 +1510,7 @@ Contains topicwise list of solved problems.
 | [justified-text](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/justified-text/) | Medium |
 | [kadanes-algorithm](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/kadanes-algorithm/) | Medium |
 | [koko-eating-bananas](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/koko-eating-bananas/) | Medium |
+| [largest-permutation-with-corner-insertions](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Easy/largest-permutation-with-corner-insertions/) | Easy |
 | [largest-subarray-with-0-sum](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/largest-subarray-with-0-sum/) | Medium |
 | [largest-with-same-parity-adjacent-swaps](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/largest-with-same-parity-adjacent-swaps/) | Medium |
 | [longest-subarray-sum-divisible-by-k](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/longest-subarray-sum-divisible-by-k/) | Medium |
@@ -1563,6 +1565,7 @@ Contains topicwise list of solved problems.
 ## Algorithms
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [largest-permutation-with-corner-insertions](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Easy/largest-permutation-with-corner-insertions/) | Easy |
 | [second-largest](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Easy/second-largest/) | Easy |
 | [word-search](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/word-search/) | Medium |
 
@@ -1852,6 +1855,7 @@ Contains topicwise list of solved problems.
 | [closest-palindrome](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Hard/closest-palindrome/) | Hard |
 | [count-indices-that-escape-array](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/count-indices-that-escape-array/) | Medium |
 | [geeks-destination-with-special-jump](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Hard/geeks-destination-with-special-jump/) | Hard |
+| [largest-permutation-with-corner-insertions](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Easy/largest-permutation-with-corner-insertions/) | Easy |
 | [meeting-rooms-ii](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/meeting-rooms-ii/) | Medium |
 | [minimize-the-heights-i](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/minimize-the-heights-i/) | Medium |
 | [minimize-the-heights-ii](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/minimize-the-heights-ii/) | Medium |
@@ -2701,7 +2705,13 @@ Contains topicwise list of solved problems.
 | ------- | ------- |
 | [reachable-rooms](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Hard/reachable-rooms/) | Hard |
 
+## Deque
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [largest-permutation-with-corner-insertions](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Easy/largest-permutation-with-corner-insertions/) | Easy |
+
 <!---GeeksForGeeks Tags End-->
+
 
 
 
