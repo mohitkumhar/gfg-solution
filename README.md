@@ -1485,6 +1485,7 @@ Contains topicwise list of solved problems.
 
 
 
+
 <!---GeeksForGeeks Tags Start-->
 # GeeksForGeeks Tags
 
@@ -1513,6 +1514,7 @@ Contains topicwise list of solved problems.
 | [largest-permutation-with-corner-insertions](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Easy/largest-permutation-with-corner-insertions/) | Easy |
 | [largest-subarray-with-0-sum](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/largest-subarray-with-0-sum/) | Medium |
 | [largest-with-same-parity-adjacent-swaps](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/largest-with-same-parity-adjacent-swaps/) | Medium |
+| [lexicographically-largest-bitonic-sequence](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Easy/lexicographically-largest-bitonic-sequence/) | Easy |
 | [longest-subarray-sum-divisible-by-k](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/longest-subarray-sum-divisible-by-k/) | Medium |
 | [longest-subarray-with-sum-k](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/longest-subarray-with-sum-k/) | Medium |
 | [maximum-packages-within-time](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Easy/maximum-packages-within-time/) | Easy |
@@ -1566,6 +1568,7 @@ Contains topicwise list of solved problems.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [largest-permutation-with-corner-insertions](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Easy/largest-permutation-with-corner-insertions/) | Easy |
+| [lexicographically-largest-bitonic-sequence](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Easy/lexicographically-largest-bitonic-sequence/) | Easy |
 | [second-largest](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Easy/second-largest/) | Easy |
 | [word-search](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/word-search/) | Medium |
 
@@ -1856,6 +1859,7 @@ Contains topicwise list of solved problems.
 | [count-indices-that-escape-array](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/count-indices-that-escape-array/) | Medium |
 | [geeks-destination-with-special-jump](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Hard/geeks-destination-with-special-jump/) | Hard |
 | [largest-permutation-with-corner-insertions](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Easy/largest-permutation-with-corner-insertions/) | Easy |
+| [lexicographically-largest-bitonic-sequence](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Easy/lexicographically-largest-bitonic-sequence/) | Easy |
 | [meeting-rooms-ii](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/meeting-rooms-ii/) | Medium |
 | [minimize-the-heights-i](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/minimize-the-heights-i/) | Medium |
 | [minimize-the-heights-ii](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/minimize-the-heights-ii/) | Medium |
@@ -2194,6 +2198,7 @@ Contains topicwise list of solved problems.
 | [balanced-binary-tree-counter](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Easy/balanced-binary-tree-counter/) | Easy |
 | [closest-palindrome](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Hard/closest-palindrome/) | Hard |
 | [geeks-destination-with-special-jump](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Hard/geeks-destination-with-special-jump/) | Hard |
+| [lexicographically-largest-bitonic-sequence](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Easy/lexicographically-largest-bitonic-sequence/) | Easy |
 | [minimize-max-distance-of-adjacent-gas-stations](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Hard/minimize-max-distance-of-adjacent-gas-stations/) | Hard |
 | [polynomial-addition](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/polynomial-addition/) | Medium |
 | [possible-words-from-phone-digits](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Medium/possible-words-from-phone-digits/) | Medium |
@@ -2711,6 +2716,7 @@ Contains topicwise list of solved problems.
 | [largest-permutation-with-corner-insertions](https://github.com/mohitkumhar/gfg-solution/tree/main/Python3/Easy/largest-permutation-with-corner-insertions/) | Easy |
 
 <!---GeeksForGeeks Tags End-->
+
 
 
 
